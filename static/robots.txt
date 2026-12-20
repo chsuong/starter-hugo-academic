@@ -1,0 +1,38 @@
+# OpenAI (ChatGPT & SearchGPT)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Disallow: /
+
+# Google AI (Gemini / Vertex AI training - does not block Google Search)
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Disallow: /
+
+# Meta & Apple AI
+User-agent: FacebookBot
+User-agent: meta-externalagent
+User-agent: Applebot-Extended
+Disallow: /
+
+# Common Crawl (used to train many open-source models)
+User-agent: CCBot
+Disallow: /
+
+# ByteDance & Amazon
+User-agent: Bytespider
+User-agent: Amazonbot
+Disallow: /
+
+# Allow standard search engines
+User-agent: *
+Allow: /
